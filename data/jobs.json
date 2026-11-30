@@ -176,6 +176,17 @@
    "title": "2027년 제2회 생활체육처 기간제근로자 채용공고문",
    "url": "https://www.uiuc.or.kr/companyNotice/employmentPage/employment/list.do"
   },
+  "의정부도시공사|622": {
+   "date": "2026-11-30",
+   "dept": "",
+   "first_seen": "2026-11-30T16:58:51+09:00",
+   "id": "622",
+   "notified": true,
+   "source": "의정부도시공사",
+   "status": "",
+   "title": "2027년 제3회 생활체육처(복합커뮤니티팀) 기간제근로자 채용 공고",
+   "url": "https://www.uiuc.or.kr/companyNotice/employmentPage/employment/list.do"
+  },
   "의정부시청(나라일터)|380998": {
    "date": "2026-05-07",
    "dept": "경기도 의정부시",
@@ -278,7 +289,7 @@
  },
  "sources": {
   "도봉구시설관리공단": {
-   "checked": "2026-11-30T09:00:05+09:00",
+   "checked": "2026-11-30T16:58:51+09:00",
    "last_ok": "",
    "manual": true,
    "ok": true,
@@ -286,15 +297,15 @@
    "url": "https://www.dobongsiseol.or.kr/contents/employment.html?menu1=1&menu2=4&menu3=2"
   },
   "의정부도시공사": {
-   "checked": "2026-11-30T09:00:05+09:00",
-   "last_ok": "2026-11-30T09:00:05+09:00",
+   "checked": "2026-11-30T16:58:51+09:00",
+   "last_ok": "2026-11-30T16:58:51+09:00",
    "manual": false,
    "ok": true,
    "status": "정상",
    "url": "https://www.uiuc.or.kr/companyNotice/employmentPage/employment/list.do"
   },
   "의정부시청 게시판": {
-   "checked": "2026-11-30T09:00:05+09:00",
+   "checked": "2026-11-30T16:58:51+09:00",
    "last_ok": "",
    "manual": true,
    "ok": true,
@@ -302,13 +313,13 @@
    "url": "https://www.ui4u.go.kr/portal/saeol/gosiList.do?seCode=05&mId=0301110000"
   },
   "의정부시청(나라일터)": {
-   "checked": "2026-11-30T09:00:05+09:00",
-   "last_ok": "2026-11-30T09:00:05+09:00",
+   "checked": "2026-11-30T16:58:51+09:00",
+   "last_ok": "2026-11-30T16:58:51+09:00",
    "manual": false,
    "ok": true,
    "status": "정상",
    "url": "https://www.korea.kr/archive/recruitInfoList.do"
   }
  },
- "updated": "2026-11-30T09:00:05+09:00"
+ "updated": "2026-11-30T16:58:51+09:00"
 }
