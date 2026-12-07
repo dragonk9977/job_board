@@ -253,6 +253,17 @@
    "title": "2027년 임차택시 사업자 모집 공고",
    "url": "https://www.uiuc.or.kr/companyNotice/employmentPage/employment/list.do"
   },
+  "의정부도시공사|629": {
+   "date": "2026-12-07",
+   "dept": "",
+   "first_seen": "2026-12-07T16:52:36+09:00",
+   "id": "629",
+   "notified": true,
+   "source": "의정부도시공사",
+   "status": "",
+   "title": "2027년 제2회 생활체육처 기간제근로자 채용 서류심사 결과 및 면접시험 안내",
+   "url": "https://www.uiuc.or.kr/companyNotice/employmentPage/employment/list.do"
+  },
   "의정부시청(나라일터)|380998": {
    "date": "2026-05-07",
    "dept": "경기도 의정부시",
@@ -351,11 +362,22 @@
    "status": "마감 2026-11-27",
    "title": "2026년 제1회 의정부시의회 지방임기제공무원 임용시험 시행계획 공고(의정홍보_동영상콘텐츠 촬영 제작 및 의사중계 시스템운영 등-시간선택제임기제 다급)",
    "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=399676"
+  },
+  "의정부시청(나라일터)|401587": {
+   "date": "2026-12-07",
+   "dept": "경기도 의정부시",
+   "first_seen": "2026-12-07T16:52:36+09:00",
+   "id": "401587",
+   "notified": true,
+   "source": "의정부시청(나라일터)",
+   "status": "마감 2026-12-15",
+   "title": "의정부시 의료급여관리사(기간제근로자) 채용 공고",
+   "url": "https://www.korea.kr/archive/recruitInfoView.do?dataId=401587"
   }
  },
  "sources": {
   "도봉구시설관리공단": {
-   "checked": "2026-12-07T08:15:33+09:00",
+   "checked": "2026-12-07T16:52:36+09:00",
    "last_ok": "",
    "manual": true,
    "ok": true,
@@ -363,15 +385,15 @@
    "url": "https://www.dobongsiseol.or.kr/contents/employment.html?menu1=1&menu2=4&menu3=2"
   },
   "의정부도시공사": {
-   "checked": "2026-12-07T08:15:33+09:00",
-   "last_ok": "2026-12-07T08:15:33+09:00",
+   "checked": "2026-12-07T16:52:36+09:00",
+   "last_ok": "2026-12-07T16:52:36+09:00",
    "manual": false,
    "ok": true,
    "status": "정상",
    "url": "https://www.uiuc.or.kr/companyNotice/employmentPage/employment/list.do"
   },
   "의정부시청 게시판": {
-   "checked": "2026-12-07T08:15:33+09:00",
+   "checked": "2026-12-07T16:52:36+09:00",
    "last_ok": "",
    "manual": true,
    "ok": true,
@@ -379,13 +401,13 @@
    "url": "https://www.ui4u.go.kr/portal/saeol/gosiList.do?seCode=05&mId=0301110000"
   },
   "의정부시청(나라일터)": {
-   "checked": "2026-12-07T08:15:33+09:00",
-   "last_ok": "2026-12-07T08:15:33+09:00",
+   "checked": "2026-12-07T16:52:36+09:00",
+   "last_ok": "2026-12-07T16:52:36+09:00",
    "manual": false,
    "ok": true,
    "status": "정상",
    "url": "https://www.korea.kr/archive/recruitInfoList.do"
   }
  },
- "updated": "2026-12-07T08:15:33+09:00"
+ "updated": "2026-12-07T16:52:36+09:00"
 }
